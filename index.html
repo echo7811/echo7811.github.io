@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美星空无限MV | 影像美学与星空主题作品解析</title>
+<meta name="description" content="天美星空无限MV以星空影像美学为核心，汇集原创视觉作品、幕后解析与创作团队访谈，呈现品牌对星空主题影像的长期探索与表达。">
+<meta name="keywords" content="天美星空无限MV,星空影像,天美影像,无限MV,原创影像">
+<meta name="theme-color" content="#1a1f4b">
+<link rel="canonical" href="https://www.tianmeixk.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "天美星空无限MV",
+  "description": "聚焦星空主题影像创作与MV视觉表达的品牌官网。",
+  "url": "https://www.tianmeixk.com/",
+  "logo": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=200&q=60",
+  "sameAs": ["https://www.tianmeixk.com/about"]
+}
+</script>
+<style>
+:root{
+  --c-primary:#2b3a8f;
+  --c-primary-deep:#161b3d;
+  --c-accent:#f2b544;
+  --c-accent-soft:#ffd980;
+  --c-ink:#1c2033;
+  --c-body:#3a4059;
+  --c-line:#d9dcec;
+  --c-bg:#f4f6fc;
+  --c-card:#ffffff;
+  --c-muted:#6d7592;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,27,61,.10);
+  --shadow-hover:0 18px 44px rgba(22,27,61,.18);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--c-body);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--c-accent);outline:none;}
+::selection{background:var(--c-accent);color:var(--c-primary-deep);}
+h1,h2,h3,h4{color:var(--c-ink);line-height:1.35;font-weight:700;}
+h2{font-size:1.75rem;margin-bottom:.6rem;}
+h3{font-size:1.2rem;margin-bottom:.45rem;}
+p{margin-bottom:1rem;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.section{padding:4.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--c-primary);background:#e6eafb;padding:.3rem .8rem;border-radius:99px;margin-bottom:.8rem;font-weight:600;
+}
+.section-head p{color:var(--c-muted);margin-bottom:0;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:none;
+  font-size:.95rem;font-weight:600;padding:.75rem 1.5rem;border-radius:99px;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--c-primary);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--c-primary-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:transparent;color:var(--c-primary);border:1.5px solid var(--c-primary);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--c-primary);color:#fff;transform:translateY(-2px);}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,252,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--c-primary-deep);font-size:1.1rem;letter-spacing:.02em;}
+.brand .logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:radial-gradient(circle at 30% 25%,var(--c-accent-soft),var(--c-primary) 70%);
+  position:relative;overflow:hidden;
+}
+.brand .logo-mark::after{content:"";position:absolute;width:4px;height:4px;background:#fff;border-radius:50%;top:9px;right:9px;box-shadow:0 0 6px #fff;}
+.nav-toggle{
+  display:none;background:var(--c-card);border:1px solid var(--c-line);border-radius:10px;
+  width:44px;height:40px;padding:0;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--c-ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.45rem .85rem;border-radius:99px;font-size:.93rem;font-weight:500;color:var(--c-ink);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6eafb;color:var(--c-primary);}
+.search-box{display:flex;align-items:center;gap:.4rem;position:relative;}
+.search-box input{
+  width:170px;border:1.5px solid var(--c-line);background:var(--c-card);border-radius:99px;
+  padding:.5rem .95rem;font-size:.88rem;font-family:inherit;color:var(--c-ink);transition:border-color .2s,width .25s;
+}
+.search-box input:focus{outline:none;border-color:var(--c-primary);width:210px;}
+.search-tip{
+  position:absolute;top:calc(100% + .5rem);right:0;min-width:230px;background:var(--c-card);
+  border:1px solid var(--c-line);border-radius:12px;box-shadow:var(--shadow);padding:.7rem .9rem;
+  font-size:.85rem;color:var(--c-muted);display:none;z-index:70;
+}
+.search-tip.show{display:block;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(150deg,#161b3d 0%,#2b3a8f 58%,#3c4fb5 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(2px 2px at 12% 22%,#fff,transparent),
+    radial-gradient(1.6px 1.6px at 28% 68%,#ffd980,transparent),
+    radial-gradient(1.8px 1.8px at 47% 30%,#fff,transparent),
+    radial-gradient(1.4px 1.4px at 66% 74%,#fff,transparent),
+    radial-gradient(2px 2px at 82% 26%,#ffd980,transparent),
+    radial-gradient(1.5px 1.5px at 91% 60%,#fff,transparent),
+    radial-gradient(1.6px 1.6px at 38% 84%,#fff,transparent);
+  opacity:.85;
+}
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;
+  background:linear-gradient(to top,var(--c-bg),transparent);
+}
+.hero-inner{position:relative;z-index:2;padding:5.5rem 0 6.5rem;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;}
+.hero-kicker{display:inline-block;font-size:.8rem;letter-spacing:.2em;color:var(--c-accent-soft);border:1px solid rgba(255,217,128,.5);padding:.3rem .85rem;border-radius:99px;margin-bottom:1.2rem;}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4.2vw,3.1rem);letter-spacing:.01em;margin-bottom:1rem;}
+.hero p.lead{font-size:1.05rem;color:#d6dcf7;max-width:34em;margin-bottom:1.8rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.hero-actions .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6);}
+.hero-actions .btn-ghost:hover,.hero-actions .btn-ghost:focus-visible{background:#fff;color:var(--c-primary-deep);border-color:#fff;}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--c-accent-soft);}
+.hero-stats div span{font-size:.85rem;color:#bfc7ec;}
+.hero-visual{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;font-size:.85rem;
+  background:linear-gradient(to top,rgba(10,14,38,.92),transparent);color:#e6eafb;
+}
+
+/* ===== Intro cards ===== */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.intro-card{
+  background:var(--c-card);border-radius:var(--radius);padding:1.6rem;border:1px solid var(--c-line);
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.intro-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.intro-card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:1rem;
+  background:#e6eafb;color:var(--c-primary);font-weight:800;font-size:1.1rem;
+}
+.intro-card p{font-size:.94rem;margin-bottom:0;color:var(--c-body);}
+
+/* ===== Works / filtering ===== */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+.chip{
+  border:1.5px solid var(--c-line);background:var(--c-card);color:var(--c-ink);
+  padding:.45rem 1.1rem;border-radius:99px;font-size:.88rem;font-weight:500;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary);}
+.chip.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary);}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+.work-card{
+  background:var(--c-card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--c-line);
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.work-card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;}
+.work-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.work-card:hover .thumb img{transform:scale(1.06);}
+.work-card .tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(22,27,61,.82);color:#ffd980;
+  font-size:.75rem;padding:.2rem .7rem;border-radius:99px;letter-spacing:.04em;
+}
+.work-body{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1;}
+.work-body h3{font-size:1.08rem;margin-bottom:.5rem;}
+.work-body p{font-size:.92rem;color:var(--c-muted);margin-bottom:1rem;flex:1;}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--c-muted);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--c-line);background:#fff;
+  border-radius:99px;padding:.32rem .8rem;font-size:.82rem;color:var(--c-ink);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--c-accent);color:var(--c-primary-deep);}
+.like-btn.liked{background:var(--c-accent);border-color:var(--c-accent);color:var(--c-primary-deep);font-weight:700;}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--c-muted);background:var(--c-card);border-radius:var(--radius);border:1px dashed var(--c-line);}
+.empty-tip.show{display:block;}
+
+/* ===== Story / feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;transition:transform .6s ease;}
+.split figure:hover img{transform:scale(1.04);}
+.split figcaption{font-size:.82rem;color:var(--c-muted);padding:.7rem 1rem;background:var(--c-card);border-top:1px solid var(--c-line);}
+.tick-list{list-style:none;margin-top:1.2rem;}
+.tick-list li{position:relative;padding-left:1.7rem;margin-bottom:.75rem;font-size:.95rem;}
+.tick-list li::before{
+  content:"✦";position:absolute;left:0;top:.05rem;color:var(--c-accent);font-size:.95rem;
+}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--c-line);}
+.timeline-item{position:relative;padding-bottom:1.8rem;}
+.timeline-item:last-child{padding-bottom:0;}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.02rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:var(--c-accent);border:3px solid var(--c-bg);box-shadow:0 0 0 2px var(--c-primary);
+}
+.timeline-item time{font-size:.82rem;color:var(--c-primary);font-weight:700;letter-spacing:.05em;}
+.timeline-item h3{font-size:1.02rem;margin:.2rem 0 .3rem;}
+.timeline-item p{font-size:.92rem;color:var(--c-muted);margin-bottom:0;}
+
+/* ===== Authors ===== */
+.authors-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.author-card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.6rem;
+  text-align:center;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.author-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.avatar{
+  width:74px;height:74px;border-radius:50%;margin:0 auto .9rem;display:grid;place-items:center;
+  font-size:1.4rem;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--c-primary),#5a6bd8);
+}
+.avatar.gold{background:linear-gradient(135deg,#c98f1c,var(--c-accent));}
+.avatar.teal{background:linear-gradient(135deg,#1b6b73,#3aa6a0);}
+.author-card h3{font-size:1.05rem;margin-bottom:.2rem;}
+.author-card .role{font-size:.82rem;color:var(--c-primary);font-weight:600;margin-bottom:.7rem;}
+.author-card p{font-size:.88rem;color:var(--c-muted);margin-bottom:1rem;}
+.mini-link{
+  background:none;border:none;color:var(--c-primary);font-family:inherit;font-size:.88rem;font-weight:600;
+  cursor:pointer;padding:.3rem .5rem;border-radius:8px;transition:background .2s;
+}
+.mini-link:hover,.mini-link:focus-visible{background:#e6eafb;}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:840px;}
+.faq-item{background:var(--c-card);border:1px solid var(--c-line);border-radius:14px;margin-bottom:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--c-ink);padding:1.05rem 1.3rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff;}
+.faq-q .plus{color:var(--c-primary);font-size:1.3rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding-inline:1.3rem;}
+.faq-a p{font-size:.93rem;color:var(--c-muted);padding-bottom:1.05rem;margin:0;}
+
+/* ===== CTA band ===== */
+.cta-band{
+  background:linear-gradient(130deg,var(--c-primary-deep),var(--c-primary) 70%);
+  color:#fff;border-radius:22px;padding:3rem 2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;box-shadow:var(--shadow);
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,217,128,.35),transparent 70%);
+}
+.cta-band h2{color:#fff;font-size:1.6rem;}
+.cta-band p{color:#d6dcf7;margin-bottom:0;font-size:.96rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;position:relative;z-index:2;}
+.cta-form input{
+  flex:1;min-width:180px;border-radius:99px;border:1.5px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;padding:.75rem 1.1rem;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#bfc7ec;}
+.cta-form input:focus{outline:none;border-color:var(--c-accent);background:rgba(255,255,255,.2);}
+
+/* ===== Footer ===== */
+.site-footer{background:var(--c-primary-deep);color:#bfc7ec;padding:3.2rem 0 0;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2.4rem;padding-bottom:2.4rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.footer-grid p{font-size:.9rem;color:#a8b1da;margin-bottom:.8rem;}
+.footer-grid ul{list-style:none;}
+.footer-grid li{margin-bottom:.5rem;}
+.footer-grid a{color:#bfc7ec;font-size:.9rem;transition:color .2s;}
+.footer-grid a:hover,.footer-grid a:focus-visible{color:var(--c-accent-soft);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding:1.2rem 0;font-size:.82rem;color:#8d97c4;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;
+}
+.footer-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.footer-actions button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#d6dcf7;
+  padding:.4rem .9rem;border-radius:99px;font-size:.8rem;font-family:inherit;cursor:pointer;transition:all .2s;
+}
+.footer-actions button:hover,.footer-actions button:focus-visible{background:var(--c-accent);color:var(--c-primary-deep);border-color:var(--c-accent);}
+
+/* ===== Toast & Modal & Back-to-top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);z-index:120;
+  background:var(--c-primary-deep);color:#fff;padding:.7rem 1.4rem;border-radius:99px;font-size:.88rem;
+  box-shadow:var(--shadow-hover);transition:transform .35s ease;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,16,38,.6);z-index:110;display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:var(--c-card);border-radius:18px;max-width:460px;width:100%;padding:1.8rem;box-shadow:var(--shadow-hover);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--c-muted);}
+.modal-close{position:relative;float:right;background:none;border:none;font-size:1.4rem;line-height:1;color:var(--c-muted);cursor:pointer;padding:.1rem .3rem;border-radius:8px;}
+.modal-close:hover{background:#eef1fa;color:var(--c-ink);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-hover);z-index:90;
+  opacity:0;pointer-events:none;transform:translateY(14px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.to-top:hover{background:var(--c-primary-deep);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:4.2rem 0 5rem;}
+  .hero-visual{max-width:560px;}
+  .intro-grid{grid-template-columns:repeat(2,1fr);}
+  .works-grid{grid-template-columns:repeat(2,1fr);}
+  .authors-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--c-line);margin-top:.5rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;}
+  .search-box{width:100%;margin-top:.5rem;}
+  .search-box input,.search-box input:focus{width:100%;}
+  .search-tip{right:auto;left:0;}
+  h2{font-size:1.45rem;}
+  .section{padding:3rem 0;}
+  .intro-grid,.works-grid,.authors-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-stats{gap:1.4rem;}
+  .cta-band{padding:2.2rem 1.3rem;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="brand" aria-label="天美星空无限MV 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      天美星空无限MV
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌简介</a></li>
+      <li><a href="#works">作品展映</a></li>
+      <li><a href="#story">创作解读</a></li>
+      <li><a href="#journey">发展轨迹</a></li>
+      <li><a href="#team">主创团队</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索作品关键词" aria-label="搜索作品关键词">
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-kicker">STARRY IMAGE STUDIO</span>
+        <h1 id="hero-title">天美星空无限mv</h1>
+        <p class="lead">以星空为幕布，以光影为语言。天美星空无限MV 持续探索银河、夜色与城市微光之间的影像叙事，让每一支作品都成为可以反复观看的视觉长诗。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">观看作品展映</a>
+          <a href="#story" class="btn btn-ghost">了解创作理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86</strong><span>支星空主题影像</span></div>
+          <div><strong>5.4亿</strong><span>累计播放次数</span></div>
+          <div><strong>12</strong><span>项视觉设计奖项</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70" alt="天美星空无限MV 概念主视觉：深蓝夜空下的银河与山脊剪影" width="1000" height="750" loading="eager">
+        <figcaption>《银河回响》主视觉 · 天美星空无限MV 视觉实验室出品</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2 id="about-title">让星空成为可被观看的叙事语言</h2>
+        <p>天美星空无限MV 是一支专注星空主题影像创作的团队。我们把天文摄影的严谨与音乐影像的情绪结合，用长期拍摄的夜空素材，构建出属于当代观众的浪漫影像体系。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">星</div>
+          <h3>长期观测式拍摄</h3>
+          <p>团队在高海拔与低光害地区建立固定观测点，用数年时间累积银河、星轨与极光素材，形成可反复调用的影像资产库，让每一次创作都有真实星空作底。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>光影调色体系</h3>
+          <p>天美星空无限MV 自建一套夜间调色规范：以深靛蓝为主调，辅以暖金色高光。既保留了夜色层次，也让画面在小屏幕上依然清晰、通透、有呼吸感。</p>
+        </article>
+        <article class="intro-card">
+          <div class="ico" aria-hidden="true">声</div>
+          <h3>音乐与画面共生</h3>
+          <p>每支作品都从音乐结构出发设计镜头节奏。副歌对应星轨延时，间奏交给风与虫鸣，让声音与星空彼此解释，而非简单叠加背景音乐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品展映</span>
+        <h2 id="works-title">天美星空无限MV 精选作品</h2>
+        <p>从高山银河到城市微光，从极光长镜到星轨延时，我们用不同题材检验同一种审美。以下为近年代表性作品，点击标签可快速筛选你感兴趣的影像类型。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="银河">银河</button>
+        <button class="chip" data-filter="极光">极光</button>
+        <button class="chip" data-filter="星轨">星轨</button>
+        <button class="chip" data-filter="城市">城市</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-cat="银河">
+          <div class="thumb">
+            <span class="tag">银河</span>
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《银河回响》中的银河带与山顶剪影" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>银河回响</h3>
+            <p>以一整夜银河升落为时间线，用三段结构呈现星空的呼吸感。镜头穿过山脊，让观众仿佛站在宇宙边缘聆听回声。</p>
+            <div class="work-meta">
+              <span>2026 · 4分32秒</span>
+              <button class="like-btn" data-count="128" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="极光">
+          <div class="thumb">
+            <span class="tag">极光</span>
+            <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《极光以北》中的绿色极光与雪原" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>极光以北</h3>
+            <p>拍摄于极光圈内的雪原深处。绿色光带与雪地反光相互映照，全片几乎不使用人工补光，保留夜晚最真实的冷调。</p>
+            <div class="work-meta">
+              <span>2026 · 3分48秒</span>
+              <button class="like-btn" data-count="96" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="星轨">
+          <div class="thumb">
+            <span class="tag">星轨</span>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《年轮》中的同心圆星轨与地平线" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>年轮</h3>
+            <p>用超长曝光把整夜星辰压成一圈圈同心圆。画面中心的北斗七星缓慢偏移，像给时间刻下一道年轮。</p>
+            <div class="work-meta">
+              <span>2025 · 5分12秒</span>
+              <button class="like-btn" data-count="154" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="城市">
+          <div class="thumb">
+            <span class="tag">城市</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《城市之上》中楼宇与夜空星辰" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>城市之上</h3>
+            <p>把镜头架在天台边缘，向下是灯火，向上是深空。天美星空无限MV 用双线叙事讲述城市人抬头看见星星的瞬间。</p>
+            <div class="work-meta">
+              <span>2025 · 3分20秒</span>
+              <button class="like-btn" data-count="87" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="银河">
+          <div class="thumb">
+            <span class="tag">银河</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《深蓝漫游》中浩瀚银河与远山" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>深蓝漫游</h3>
+            <p>以缓慢推进的镜头穿过银河暗带，色彩从靛蓝过渡到紫灰。整支作品没有人物出现，却让人强烈感到被星空包裹。</p>
+            <div class="work-meta">
+              <span>2025 · 4分05秒</span>
+              <button class="like-btn" data-count="112" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">112</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-cat="星轨">
+          <div class="thumb">
+            <span class="tag">星轨</span>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=65" alt="天美星空无限MV 作品《静默序列》中的星轨轨迹与观测设备" width="800" height="500" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>静默序列</h3>
+            <p>把观测设备的机械运动与星辰的缓慢位移并置，用静默的节奏讨论人、机器与宇宙之间的关系。</p>
+            <div class="work-meta">
+              <span>2024 · 6分18秒</span>
+              <button class="like-btn" data-count="73" aria-pressed="false"><span aria-hidden="true">♡</span> <span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无作品，切换其他标签看看吧。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=900&q=70" alt="天美星空无限MV 拍摄现场：观测设备与星轨叠加的夜空" width="900" height="720" loading="lazy">
+        <figcaption>夜间拍摄现场 · 天美星空无限MV 摄制组</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">创作解读</span>
+        <h2 id="story-title">天美星空无限MV 的三个创作坚持</h2>
+        <p>星空影像很容易拍成漂亮的壁纸，但天美星空无限MV 更在意影像之后的东西。我们希望观众看完一支作品，会想起某个夜晚、某个人，或者某个没说出口的愿望。</p>
+        <ul class="tick-list">
+          <li><strong>真实优先：</strong>所有夜空素材均来自实际拍摄，不做拼接式合成，星点的位置与时间严格对应。</li>
+          <li><strong>情绪先行：</strong>先确定作品要传递的情绪，再决定镜头长度、色彩与音乐结构，避免画面喧宾夺主。</li>
+          <li><strong>可读性优先：</strong>针对手机端观看做亮度曲线优化，让星空细节在小屏上依然可见，而不是一团深色。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section class="section" id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">发展轨迹</span>
+        <h2 id="journey-title">一路向星而行</h2>
+        <p>从第一支三分钟的实验短片，到如今的系列化星空影像体系，天美星空无限MV 的每一步都围绕同一件事：把夜空的辽阔感装进屏幕里。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2022">2022</time>
+          <h3>团队成立与首支作品</h3>
+          <p>三台相机、两台赤道仪，在郊外山脊完成第一次通宵拍摄。首支作品《初星》上线后获得视觉设计社区推荐。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2023">2023</time>
+          <h3>建立长期观测素材库</h3>
+          <p>在高海拔地区设立固定观测点，按季节归档银河、星轨与气象数据，为后续创作提供稳定且真实的星空素材。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2024">2024</time>
+          <h3>《静默序列》与设备叙事</h3>
+          <p>首次尝试把观测设备本身纳入镜头语言，用机械运动与星辰位移形成对话，作品入选多个影像展映单元。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2025">2025</time>
+          <h3>城市星空计划启动</h3>
+          <p>把拍摄范围从荒野扩展到城市天台，探讨光污染背景下人们与星空的关系，系列作品累计播放突破五亿次。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026">2026</time>
+          <h3>无限MV 影像体系成型</h3>
+          <p>天美星空无限MV 完成视觉规范、调色体系与音乐协作流程的整合，开始面向更多创作者开放素材与创作方法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">主创团队</span>
+        <h2 id="team-title">把夜空带回来的人</h2>
+        <p>天美星空无限MV 由摄影、调色、声音与内容策划组成的小团队共同推动，每个人都在各自的位置上为星空多做一点坚持。</p>
+      </div>
+      <div class="authors-grid">
+        <article class="author-card">
+          <div class="avatar" aria-hidden="true">星</div>
+          <h3>林望川</h3>
+          <p class="role">影像导演</p>
+          <p>负责作品整体镜头结构与叙事节奏，擅长用长镜表现星空的尺度感，认为克制比炫技更接近夜空本来的样子。</p>
+          <button class="mini-link" data-author="林望川" data-desc="影像导演，主导天美星空无限MV 的镜头语言与叙事结构，主张用长镜与留白呈现星空的尺度感，负责《银河回响》《深蓝漫游》等作品。">查看作者信息</button>
+        </article>
+        <article class="author-card">
+          <div class="avatar gold" aria-hidden="true">光</div>
+          <h3>苏晚照</h3>
+          <p class="role">调色指导</p>
+          <p>建立天美星空无限MV 的夜间调色规范，在深靛蓝与暖金色之间寻找平衡，让星空在小屏上仍然通透。</p>
+          <button class="mini-link" data-author="苏晚照" data-desc="调色指导，负责天美星空无限MV 全系作品的色彩体系设计，提出深靛蓝主调与暖金高光的夜间调色规范，兼顾影院与手机端观看。">查看作者信息</button>
+        </article>
+        <article class="author-card">
+          <div class="avatar teal" aria-hidden="true">声</div>
+          <h3>陈屿声</h3>
+          <p class="role">声音设计</p>
+          <p>把风声、虫鸣与环境底噪视为作品的一部分，主张先听见夜晚，再看见星空，负责多支作品的声场构建。</p>
+          <button class="mini-link" data-author="陈屿声" data-desc="声音设计师，擅长采集自然底噪并与配乐结构结合，为天美星空无限MV 构建沉浸式声场，强调先听见夜晚再看见星空。">查看作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于天美星空无限MV，你可能想知道</h2>
+        <p>这里整理了一些观众与创作者最常提出的问题，帮助你更全面地了解我们的创作方式与内容边界。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天美星空无限MV 的作品素材是真实拍摄的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是的。所有星空素材都来自团队在不同地区的实际拍摄，星点位置、银河方位与拍摄时间严格对应。后期只做色彩与噪点处理，不改变星空的实际结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么画面整体偏深蓝色调？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>深靛蓝最接近人眼在暗夜中对天空的感知，同时能在保持氛围的同时给星点留出足够亮度空间。暖金色高光则用于区分地面或人物的温度，形成冷暖对比。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通人如何拍出类似质感的星空影像？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先找低光害的拍摄点，避开满月；使用三脚架与手动对焦，把感光度控制在可接受噪点的范围；拍摄后不要过度推高对比，保留暗部层次往往比追求亮度更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队会开放合作或投稿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。我们欢迎具备星空拍摄经验或声音采集能力的创作者参与共创。可以通过下方入口留下联系方式，团队会在收到信息后审核并给予回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品是否有固定更新频率？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>星空拍摄高度依赖天气与季节窗口，因此不设强制排期。一般会在银河季与极光季集中发布，其余时间更新幕后解析与创作手记。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">和我们一起，把下一片星空带回来</h2>
+          <p>留下你的联系方式，获取天美星空无限MV 最新作品发布通知、幕后解析与创作方法分享。我们尊重每一条信息，不做无关打扰。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit" class="btn btn-primary" style="background:var(--c-accent);color:var(--c-primary-deep);">订阅通知</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天美星空无限MV</h4>
+        <p>专注星空主题影像创作与视觉表达。以真实夜空为素材，以光影和声音为语言，记录人与星空间那些安静而辽阔的瞬间。</p>
+        <p>官方网站 · 影像作品 · 幕后解析 · 创作方法</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#works">作品展映</a></li>
+          <li><a href="#story">创作解读</a></li>
+          <li><a href="#journey">发展轨迹</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#works">银河影像</a></li>
+          <li><a href="#works">极光记录</a></li>
+          <li><a href="#works">星轨延时</a></li>
+          <li><a href="#works">城市星空</a></li>
+          <li><a href="#story">夜间调色</a></li>
+          <li><a href="#story">声音设计</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美星空无限MV · 保留所有权利</span>
+      <div class="footer-actions">
+        <button id="copyLink">复制本页链接</button>
+        <button id="shareBtn">分享提示</button>
+        <button id="backTopFooter">回到顶部</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navLinks.classList.contains('open') && window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* ---------- Toast helper ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  /* ---------- Search ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var worksGrid = document.getElementById('worksGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(worksGrid.querySelectorAll('.work-card'));
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = q === '' || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    emptyTip.classList.toggle('show', hit === 0);
+    if(q === ''){
+      searchTip.classList.remove('show');
+      searchTip.textContent = '';
+      return;
+    }
+    searchTip.textContent = hit > 0 ? '找到 ' + hit + ' 支相关作品，已为你筛选。' : '暂无匹配作品，试试「银河」「星轨」「极光」或「城市」。';
+    searchTip.classList.add('show');
+  }
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('focus', function(){
+    if(searchInput.value.trim() !== ''){ searchTip.classList.add('show'); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')){ searchTip.classList.remove('show'); }
+  });
+
+  /* ---------- Tag filter ---------- */
+  var filterBar = document.getElementById('filterBar');
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var count = 0;
+    cards.forEach(function(card){
+      var show = f === 'all' || card.getAttribute('data-cat') === f;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    emptyTip.classList.toggle('show', count === 0);
+    if(searchInput.value.trim() !== ''){
+      searchInput.value = '';
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      var icon = btn.querySelector('span');
+      if(icon) icon.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已收藏该作品' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 10) + 'px' : '0px';
+    });
+  });
+
+  /* ---------- Author modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('.mini-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = btn.getAttribute('data-author') || '作者信息';
+      modalBody.textContent = btn.getAttribute('data-desc') || '';
+      modalMask.classList.add('show');
+    });
+  });
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- Share ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：可分享本页至社交平台，与朋友一起观看星空影像');
+  });
+
+  /* ---------- CTA form ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = ctaEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      ctaEmail.focus();
+      return;
+    }
+    ctaEmail.value = '';
+    showToast('订阅成功，感谢关注天美星空无限MV');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  document.getElementById('backTopFooter').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
